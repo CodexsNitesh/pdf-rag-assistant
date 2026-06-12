@@ -2,9 +2,9 @@
 .env
 __pycache__/
 
+docs_files/
 doc_files/
+
 *.db
-
 .streamlit/
-
 *.pyc

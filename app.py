@@ -34,8 +34,6 @@ def process_document(path):
     loader = PyPDFDirectoryLoader(path)
     docs = loader.load()
 
-    # print(docs[0].page_content[:2000])
-
     #split into chunks
     splitter = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=200)
     splitted_docs = splitter.split_documents(documents=docs)
