@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+
+doc_files/
+*.db
+
+.streamlit/
+
+*.pyc
